@@ -1,0 +1,9 @@
+# Build output
+flight_booking
+flight_booking.exe
+*.o
+*.out
+
+# Runtime data (generated on first run)
+flights.txt
+bookings.txt
